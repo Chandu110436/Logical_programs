@@ -1,4 +1,3 @@
-
 n=int(input("enter a num:"))
 total=[]
 for i in range(2,n+1):
