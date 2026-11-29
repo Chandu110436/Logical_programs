@@ -1,4 +1,4 @@
-n=int(input("Enter a num:"))
+n=int(input("Enter a num:")) #insert a num
 sum = 0
 tostring = str(n)
 for i in tostring:
