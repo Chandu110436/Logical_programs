@@ -7,3 +7,4 @@ for i in range (1,n+1): #check the range from 1 to n+1
 print("\nSum=",sum) #print sum 
 
 #Time complexity is O(n).
+
