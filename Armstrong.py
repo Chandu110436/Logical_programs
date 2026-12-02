@@ -9,3 +9,9 @@ if sum == n: #checks the sum is equal to n
 else: #if the sum is not equal to n
     print("For",n,"the sum is:",sum) #print the n and sum 
     print("So",n,"Is not an armstrong") #print it is not an armsrrong
+
+#Time cmplexity is O(log n)
+#Output
+'''EX_1: 
+Enter a num : 153
+153 is Armstrong'''
