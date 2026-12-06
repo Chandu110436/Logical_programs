@@ -25,3 +25,10 @@ def swap(x,y):
     return y,x
 a,b=swap(a,b)
 print("After swapping: a=",a,"b=",b)
+
+
+print("Method 5: Using temp")
+c=a
+a=b
+b=c
+print("After swapping: a=",a,"b=",b)

@@ -1,3 +1,4 @@
+#Program to find prime numbers from 1 to n and count them
 n=int(input("enter a num:"))
 total=[]
 for i in range(2,n+1):
@@ -7,4 +8,4 @@ for i in range(2,n+1):
     else:
         print (i,end=" ")
         total.append(i)
-print("No of prime nums from 1 to",n,"is",len(total))
+print("\nNo of prime nums from 1 to",n,"is",len(total))
